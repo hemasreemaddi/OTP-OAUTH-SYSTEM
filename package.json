@@ -1,0 +1,15 @@
+{
+  "name": "otp-auth-system",
+  "version": "1.0.0",
+  "description": "Abuse-Resistant OTP Authentication System",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["otp", "authentication", "security"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
